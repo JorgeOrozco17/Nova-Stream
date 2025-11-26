@@ -44,13 +44,26 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(platform(libs.androidx.compose.bom))
+
+    // UI Básica
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
-    implementation(libs.androidx.tv.foundation)
-    implementation(libs.androidx.tv.material)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.compose.material3)
+
+    // TV Libraries
+    implementation("androidx.tv:tv-material:1.0.0")
+    // tv-foundation is included in tv-material
+
+    // Esta librería contiene los iconos 'Movie' y 'Tv'
+    implementation("androidx.compose.material:material-icons-extended:1.7.5")
+
+    // --- IMÁGENES ---
+    implementation("io.coil-kt:coil-compose:2.7.0")
+
+    // Test y Debug
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
